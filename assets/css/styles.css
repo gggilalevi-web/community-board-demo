@@ -179,7 +179,7 @@ img { max-width: 100%; }
 }
 @media (min-width: 720px) { .month__day { min-height: 92px; padding: 6px; } }
 .month__day--out { background: #F2F3EE; }
-.month__day--out .month__date { color: #6B7079; }
+.month__day--out .month__date { color: #5A5F68; }
 .month__day--today { border: 2px solid var(--charcoal); box-shadow: inset 0 0 0 2px var(--lime); }
 .month__date { font-size: .85rem; font-weight: 700; }
 .month__day--today .month__date {

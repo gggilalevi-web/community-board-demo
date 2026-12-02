@@ -3,14 +3,16 @@
 - Branch: s/members
 - Allowed scope: assets/js/members.js, handoffs/members.md
 - IDs: US-2
-- Status: in progress
+- Status: waiting
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
+1. PR #5 ready: https://github.com/gggilalevi-web/community-board-demo/pull/5. Merge? Recommendation: yes. After it and the events-tip PR are on main, check the live console once.
 
 ## Log
 - claimed
 - members.js committed; merged origin/main (already up to date); headless checks run
+- PR #5 opened; asking for merge approval
 
 ## What changed
 - `assets/js/members.js` (new): renders into `#members-mount`. Cards: initials circle, name, field · city, one sentence; no photos.

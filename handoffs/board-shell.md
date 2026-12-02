@@ -3,13 +3,15 @@
 - Branch: s/board-shell
 - Allowed scope: index.html, assets/css/styles.css, assets/data.js, handoffs/board-shell.md
 - IDs: UI-1, R1, R2
-- Status: in progress
+- Status: waiting
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
+1. PR #3 ready: https://github.com/gggilalevi-web/community-board-demo/pull/3. Merge? Recommendation: yes, then check the live URL in a browser at desktop and 375px (the headless check could not run here). Open items 1–3 do not block merging.
 
 ## Log
 - claimed
+- PR #3 opened, waiting for merge approval
 - shell, styles, data committed; static checks pass; headless browser not available on server
 
 ## What changed

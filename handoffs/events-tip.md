@@ -3,17 +3,17 @@
 - Branch: s/events-tip
 - Allowed scope: assets/js/events.js, assets/js/tip.js, handoffs/events-tip.md
 - IDs: US-1, US-3, US-4, R1, R2
-- Status: in progress
+- Status: done
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
-1. PR #4 ready: https://github.com/gggilalevi-web/community-board-demo/pull/4. Merge? Recommendation: yes, then open the live URL at desktop and 375px to do the browser check that could not run here (What to test). Open items 1–2 do not block merging.
 
 ## Log
 - claimed
 - events.js and tip.js committed; jsdom checks pass; headless browser not available on server
 - PR #4 opened, waiting for merge approval
 - reply 001 received
+- PR #4 merged by the planning chat; session done
 
 ## What changed
 - `assets/js/events.js` (US-1, R1): month grid Sun–Sat in `#calendar-mount`, opens on the current month in Asia/Jerusalem (December 2026). Previous/next buttons (RTL: previous on the right), today marked with `.month__day--today` + `aria-current="date"`, events as `.month__event` buttons in their day cell (R1 uses `.month__event--real`). Click/Enter/Space opens a `<dialog class="dialog">` with title, date + time, place, description (and a `.badge--real` for R1); Esc, ✕ or backdrop closes it and focus returns to the event. Uses only shell classes.

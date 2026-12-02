@@ -3,7 +3,7 @@
 - Branch: s/members
 - Allowed scope: assets/js/members.js, handoffs/members.md
 - IDs: US-2
-- Status: waiting
+- Status: in progress
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
@@ -13,6 +13,7 @@
 - claimed
 - members.js committed; merged origin/main (already up to date); headless checks run
 - PR #5 opened; asking for merge approval
+- reply 001 received
 
 ## What changed
 - `assets/js/members.js` (new): renders into `#members-mount`. Cards: initials circle, name, field · city, one sentence; no photos.
